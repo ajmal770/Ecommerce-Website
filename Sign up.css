@@ -1,0 +1,83 @@
+body{
+    background-image: url(./sales-concept-with-cart-bags.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.main{
+    border: 1px solid  rgb(1, 1, 0);
+   
+    width: 380px;
+    height: auto;
+    position: relative;
+    left: 400px;
+    border-radius: 30px;
+    padding: 20px 0;
+
+
+} 
+
+h1{
+    position: relative;
+    text-align: center;
+}
+form{
+    position: relative;
+    top: 0px;
+}
+
+form > div{
+    position: relative;
+    top: 0;
+}
+label{
+    position: relative;
+
+    margin-left: 65px;
+    margin-bottom: 5px;
+    
+}
+
+input{
+    display: block;
+    position: relative;
+    left: 65px;
+    width: 250px;
+    height: 25px;
+    border-radius: 5px;
+    border:1px solid white;
+}
+
+.error {
+    display: block;
+    margin-left: 65px;
+    font-size: 0.85em;
+    color: red;
+    margin-top: 3px;
+}
+
+
+button{
+    border-color: white;
+    background-color: rgb(34, 168, 168);
+    position: relative;
+    left: 68px;
+    width: 254px;
+    height: 35px;
+    border-radius: 45px;
+    bottom: 15px;
+    font-size: larger;
+    
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+

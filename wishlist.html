@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist</title>
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            background-color: white;
+            overflow-x: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <!-- Header label -->
+        <div id="sub1">
+            <div class="nav d-flex align-items-center px-4">
+                <input type="text" id="searchInput" class="form-control me-2" placeholder="Search products..."
+                    autocomplete="off">
+                <button id="searchButton" class="btn"><i class="fas fa-search"></i></button>
+                <div class="dropdown">
+                </div>
+            </div>
+        </div>
+        <!-- Label -->
+        <div id="sub2">
+            <ul>
+                <li id="item1"><a href="">Electronics</a></li>
+                <li id="item2"><a href="">TVs & Appliances</a></li>
+                <li id="item3"><a href="">Men</a></li>
+                <li id="item4"><a href="">Women</a></li>
+                <li id="item5"><a href="">Baby & Kids</a></li>
+                <li id="item6"><a href="">Home & Furniture</a></li>
+                <li id="item7"><a href="">Sports, Books & More</a></li>
+                <li id="item8"><a href="">Flights</a></li>
+                <li id="item9"><a href="">Offer Zone</a></li>
+            </ul>
+        </div>
+        <!-- id -->
+
+        <div id="sub3">
+            <img src="./young-men-head-avatar-icon-260nw-1848738313.png" alt="">
+            <p>Hello</p><br>
+            <samp>Batman</samp>
+        </div>
+
+        <!-- order -->
+        <div id="sub4">
+
+            <div id="order">
+                <p id="p1">My order ></p>
+            </div>
+
+
+
+            <div id="order1">
+                <p id="p2">ACCOUNT SETTINGS</p>
+                <!-- <button id="left">&#10095;</button> -->
+                <p id="p3">Profile Information</p>
+                <p id="p4">Manage Addresses</p>
+                <p id="p5">PAN Card Information</p>
+
+            </div>
+
+
+
+            <div id="order2">
+                <div id="box1">
+                    <p id="p6">PAYMENTS</p>
+                    <p id="p7">Gift Cards</p>
+                    <p id="p8">Saved UPI</p>
+                    <p id="p9">Saved Cards.</p>
+                </div>
+            </div>
+            <div id="order3">
+                <div id="box2">
+
+                    <p id="p10">MY STUFF</p>
+                    <p id="p11">My Coupons</p>
+                    <p id="p12">My Reviews & Ratings</p>
+                    <p id="p13">All Notifications</p>
+                    <p id="p14">My Wishlist</p>
+
+                </div>
+            </div>
+            <div id="order4">
+
+                <p id="p15">My Wishlist</p>
+                
+            </div>
+
+            <div id="Order5">
+                <h4>Logout</h4>
+            </div>
+        </div>
+
+        <!-- wishlist -->
+
+        <div id="sub5">
+            <h1 id="hedd">wishlist Added Items</h1> <hr>
+        
+            <div id="wishlist"></div>
+        
+            <div id="wishlist-item"></div>
+        
+        
+        
+            <div class="wishlist-item2"></div>
+
+
+
+            <div class="wishlist-item3">
+
+            </div>
+
+            <div class="wishlist-item4">
+
+            </div>
+
+            <div class="wishlist-item5"></div>
+
+
+            <div class="wishlist-item6">
+
+            </div>
+
+            <div class="wishlist-item7"></div>
+
+
+            <div class="wishlist-item8">
+
+            </div>
+
+            <div class="wishlist-item9"></div>
+        </div>
+
+    </div>
+
+
+    <script src="wishlist.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+        integrity="sha384-KyZXEAg3QhqLMpG8r+Knujsl5+5hb7x1l5e5q5e5r5e5e5e5e5e5e5e5e5e5e5e5"
+        crossorigin="anonymous"></script>
+
+
+   <script>
+        function getQueryParams() {
+            const params = new URLSearchParams(window.location.search);
+            return {
+                title: params.get('title'),
+                price: params.get('price'),
+                image: params.get('image')
+            };
+        }
+
+        window.onload = function () {
+            const { title, price, image } = getQueryParams();
+            const container = document.getElementById('wishlist');
+
+            if (title && price && image) {
+                container.innerHTML = `
+                    <div class="card img-fluid" style="width:200px; margin-bottom: 20px;" id="wishlist-item">
+                        <img class="img-top" src="${decodeURIComponent(image)}" alt="${decodeURIComponent(title)}" style="width: 200px;" height="200px">
+                        <div class="card-body">
+                            <h4 class="card-title">${decodeURIComponent(title)}</h4>
+                            <p>${decodeURIComponent(price)}</p>
+                            <button class="btn btn-secondary"
+                                                         id="removeBtn"
+                                                         style=
+                                                         "border-radius: 15px; 
+                                                         background-color:cornflowerblue; 
+                                                         border: none;
+                                                         width: 100px;
+                                                         height:30px;">Delete</button>
+                        </div>
+                    </div>
+                `;
+
+                document.getElementById('removeBtn').onclick = function () {
+                    const item = document.getElementById('wishlist-item');
+                    if (item) {
+                        item.remove();
+                    }
+                };
+            } else {
+                container.innerText = ' ';
+            }
+
+            
+        };
+    </script>
+</body>
+
+</html>
+

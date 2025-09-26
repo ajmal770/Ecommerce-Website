@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+    <link rel="stylesheet" href="cart.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        body {
+            background-color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav d-flex align-items-center px-4">
+
+        <input type="text" id="searchInput" class="form-control me-2" placeholder="Search products..."
+            autocomplete="off">
+        <button id="searchButton" class="btn"><i class="fas fa-search"></i></button>
+        <div class="dropdown">
+            <button class="dropbtn">Batman</button>
+            <div class="dropdown-content">
+                <a href="#"><span class="icon">👤</span>My Profile</a>
+                <a href="#"><span class="icon">💰</span>SuperCoin Zone</a>
+                <a href="#"><span class="icon">⭐</span>Flipkart Plus Zone</a>
+                <a href="#"><span class="icon">📦</span>Orders</a>
+                <a href="#"><span class="icon">💙</span>Wishlist</a>
+                <a href="#"><span class="icon">🏷️</span>Coupons</a>
+                <a href="#"><span class="icon">🎁</span>Gift Cards</a>
+                <a href="#"><span class="icon">🔔</span>Notifications</a>
+                <a href="#"><span class="icon">⏻</span>Logout</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mainbox">
+
+        <div id="sub1">
+            <h5 style="font-size: x-large; color: black;">From Saved Addresses</h5>
+            <button id="but">Enter Delivery Pincode</button>
+
+
+        </div>
+        <div id="sub2">
+            <h4 id="Orders">Price Details</h4>
+            <hr id="line">
+
+        </div>
+
+        <div class="sub3">
+
+
+
+            <div id="cart">
+
+              
+            </div>
+            
+            <div id="item2">
+
+            </div>
+          
+            <div id="item3">
+
+            </div>
+            
+            <div id="item4">
+
+            </div>
+            
+            <div id="item5">
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="cart.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</body>
+
+</html>

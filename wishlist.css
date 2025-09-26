@@ -1,0 +1,277 @@
+#sub1{
+    border: 1px solid black;
+    background-color: blueviolet;
+    width: 1529px;
+    height: 60px;
+    position: relative;
+    right: 10px;
+    bottom: 10px;
+    border-radius: 5px;
+}
+
+.nav {
+    border: 1px solid black;
+    background-color: rgb(99, 99, 189);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    gap: 10px;
+}
+
+/* Search input */
+#searchInput {
+    width: 800px;
+    height: 40px;
+    border-radius: 8px;
+    padding: 0 10px;
+}
+
+/* Search button */
+#searchButton {
+    height: 40px;
+    width: 45px;
+    border-radius: 10%;
+    background-color: aliceblue;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    position: relative;
+    right: 5px;
+}
+
+#searchButton i {
+    font-size: 10px;
+}
+#sub2{
+    border: 1px solid whitesmoke;
+    background-color: white;
+    width: 1529px;
+    height: 40px;
+    position: relative;
+    right: 10px;
+    top: px;
+    border-radius: 5px;
+}
+
+ul{
+    list-style-type: none;  
+}
+li{
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+#item1{
+   
+    
+    position: relative;
+    left: 90px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item2{
+   
+    position: relative;
+    left: 220px;
+    bottom: 19px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item3{
+   
+    position: relative;
+    left: 400px;
+    bottom: 37px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item4{
+   
+    position: relative;
+    left: 500px;
+    bottom: 56px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item5{
+   
+    position: relative;
+    left: 600px;
+    bottom: 73px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item6{
+   
+    position: relative;
+    left: 750px;
+    bottom: 92px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item7{
+   
+    position: relative;
+    left: 930px;
+    bottom: 111px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#item8{
+   
+    position: relative;
+    left: 1140px;
+    bottom: 130px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+#item9{
+   
+    position: relative;
+    left: 1250px;
+    bottom: 149px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#sub3 {
+    display: flex;
+    align-items: center;
+    border: 1px solid whitesmoke;
+    background-color: whitesmoke;
+    width: 300px;
+    height: auto;
+    margin: 40px 0 0 100px;
+    padding: 10px;
+    gap: 15px;
+    border-radius: 4px;
+}
+
+#sub3 img {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+#sub3 p,
+#sub3 samp {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+
+#sub3 p {
+    font-weight: bold;
+}
+
+#sub3 samp {
+    color: #444;
+}
+
+/* ---------- SUB4 (Sidebar) ---------- */
+#sub4 {
+    border: 1px solid rgb(245, 245, 245);
+    background-color: whitesmoke;
+    width: 300px;
+    margin: 20px 0 0 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#sub4 > div {
+    background-color: white;
+    padding: 10px;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#order3,
+#order4,
+#order5 {
+    background-color: whitesmoke;
+}
+
+#sub4 p {
+    margin: 5px 0;
+    font-size: small;
+    cursor: pointer;
+}
+
+#p1, #p2, #p6, #p10, #p15 {
+    font-size: large;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+#sub4 p:hover {
+    color: blue;
+}
+
+
+
+#sub5{
+    border: 1px solid whitesmoke;
+    background-color: gainsboro;
+    width: 650px;
+    height: auto;
+    position: relative;
+    left: 500px;
+    bottom: 584px;
+    border-radius: 5px;
+    
+}
+
+hr{
+    color: white;
+}
+
+#wishlist{
+    position: relative;
+    left: 20px;
+    top: px;
+}
+
+
+
+#hedd{
+    text-align: center;
+    font-size: xx-large;
+    color: black;
+    position: relative;
+    bottom: 1px;
+}
+
+.btn btn-secondary{
+    border-radius: 15px;
+    background-color: brown;
+    border: none;
+
+   
+}

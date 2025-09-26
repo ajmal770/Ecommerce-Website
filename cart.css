@@ -1,0 +1,179 @@
+.nav {
+  border: 1px solid rgb(205, 193, 193);
+  background-color: rgb(99, 99, 189);
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 10px;
+}
+
+.nav {
+  position: fixed;
+  left: 0%;
+  right: 0%;
+  top: 0%;
+  width: 100%;
+  z-index: 1000;
+}
+
+.mainbox {
+  position: relative;
+  top: 50px;
+}
+
+/* Search input */
+#searchInput {
+  width: 800px;
+  height: 40px;
+  border-radius: 8px;
+  padding: 0 10px;
+}
+
+/* Search button */
+#searchButton {
+  height: 40px;
+  width: 45px;
+  border-radius: 25%;
+  background-color: aliceblue;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  position: relative;
+  right: 15px;
+}
+
+#searchButton i {
+  font-size: 10px;
+}
+
+
+#sub1 {
+  border: 1px solid   #ADADAD;
+  background-color: white;
+  width: 800px;
+  height: 60px;
+  position: relative;
+  left: 100px;
+  top: 40px;
+  border-radius: 5px;
+}
+
+h5 {
+  position: relative;
+  left: 40px;
+  top: 13px;
+}
+
+#but {
+  border-radius: 8px;
+  position: relative;
+  left: 600px;
+  bottom: 20px;
+  
+  border-color: white;
+  font-size: small;
+}
+
+#sub2 {
+  border: 2px solid #ADADAD;
+ background-color: #ece6e6;
+  width: 500px;
+  height: 500px;
+  position: relative;
+  left: 970px;
+  bottom: 20px;
+  border-radius: 5px;
+}
+
+#Orders {
+  font-size: large;
+  position: relative;
+  left: 50px;
+  top: 15px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: x-large;
+  
+}
+
+#line {
+  position: relative;
+  top: 15px;
+  height: 0.1px;
+  color: offwhite;
+}
+
+.sub3 {
+  border: 1px solid #ADADAD;
+  background-color: #ece6e6;
+  width: 800px;
+  height: 900px;
+  position: relative;
+  left: 100px;
+  bottom: 450px;
+  border-radius: 5px;
+}
+
+#dropdown {
+  width: 150px;
+  position: relative;
+  border-radius: 10px;
+  left: 200px;
+  background-color: none;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  background-color: rgb(99, 99, 189);
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 220px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.icon {
+  margin-right: 8px;
+}
+
+#cart{
+  width: 750px;
+  margin-top: 20px;
+  margin-left: 20px;
+  background-color: cornflowerblue;
+  
+}
+
